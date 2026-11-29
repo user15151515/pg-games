@@ -254,6 +254,7 @@ details.panel summary:focus-visible{outline:3px solid var(--blue);outline-offset
   </div>
   <p id="homeMsg" role="status"></p>
   <details class="panel" id="howHome"></details>
+  <a class="rulelink" href="reglas/" data-t="rules">reglas completas</a>
 </section>
 
 <section id="lobby" hidden>
@@ -351,7 +352,7 @@ const FLAGS = {
 const pl = (n, one, many) => n + ' ' + (n === 1 ? one : many);
 const TX = {
   es: {
-    leave: '← Salir', sound: 'Sonido', title: 'Bomba', name: 'Tu nombre', create: 'Crear sala', joinOpen: 'Unirse', solo: 'Individual', soloSub: 'tú contra la mecha',
+    leave: '← Salir', sound: 'Sonido', title: 'Bomba', name: 'Tu nombre', create: 'Crear sala', joinOpen: 'Unirse', solo: 'Individual', soloSub: 'tú contra la mecha', rules: 'reglas completas',
     code: 'Código de sala', enter: 'Entrar', back: '← Volver', enterTo: 'Entrar a', copy: 'Copiar enlace', copied: 'Copiado', share: 'Compartir', allRec: 'Ver todos los récords',
     start: 'Empezar', settings: 'Ajustes', yourWord: 'Tu palabra', send: 'Enviar', records: 'Récords', mode: 'Modo', diff: 'Dificultad', lives: 'Vidas', again: 'Jugar de nuevo', exit: 'Salir',
     diffs: ['Fácil', 'Normal', 'Difícil'], all: 'Todos', allF: 'Todas', byWord: 'Por palabra', rush: 'Contrarreloj',
@@ -374,7 +375,7 @@ const TX = {
     shared: 'mecha compartida', perTurn: 'mecha por turno', orders: { ring: 'círculo', bounce: 'rebote', random: 'azar' }
   },
   en: {
-    leave: '← Leave', sound: 'Sound', title: 'Bomb', name: 'Your name', create: 'Create room', joinOpen: 'Join', solo: 'Solo', soloSub: 'you against the fuse',
+    leave: '← Leave', sound: 'Sound', title: 'Bomb', name: 'Your name', create: 'Create room', joinOpen: 'Join', solo: 'Solo', soloSub: 'you against the fuse', rules: 'full rules (Spanish)',
     code: 'Room code', enter: 'Join', back: '← Back', enterTo: 'Join', copy: 'Copy link', copied: 'Copied', share: 'Share', allRec: 'See all records',
     start: 'Start', settings: 'Settings', yourWord: 'Your word', send: 'Send', records: 'Records', mode: 'Mode', diff: 'Difficulty', lives: 'Lives', again: 'Play again', exit: 'Exit',
     diffs: ['Easy', 'Normal', 'Hard'], all: 'All', allF: 'All', byWord: 'Per word', rush: 'Time attack',

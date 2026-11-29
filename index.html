@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffd93d">
 <title>pg games</title>
-<meta name="description" content="Juegos cortos para jugar con amigos.">
+<meta name="description" content="Juegos cortos para jugar con amigos desde el navegador, sin descargas ni registro: Bomba, Tutti frutti, Teclazo y Pistas.">
 <link rel="canonical" href="https://pgfantasy.cat/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="pg games">
@@ -33,6 +33,13 @@ h1.display{font-size:clamp(56px,19vw,112px);margin:0 0 56px;padding-bottom:.08em
 .game small{font-size:16px;font-weight:500}
 .spark{transform-origin:170px 32px;animation:flick .3s infinite alternate}
 @keyframes flick{to{transform:scale(.7) rotate(20deg)}}
+.first{min-height:calc(100svh - 40px)}
+.more{max-width:560px;font-weight:500;opacity:.8}
+.more h2{font-size:30px;font-weight:800;font-stretch:75%;letter-spacing:-.01em;line-height:1;margin:40px 0 10px}
+.more p{margin:0 0 14px}
+.more dt{font-weight:800;margin-top:14px}
+.more dd{margin:2px 0 0}
+.more dd a{font-size:14px;font-weight:600}
 .foot{margin-top:72px;font-size:12px;font-weight:600;opacity:.35;text-align:center}
 .foot a{text-decoration:none;margin:0 6px}
 .foot a:hover{text-decoration:underline}
@@ -43,6 +50,7 @@ h1.display{font-size:clamp(56px,19vw,112px);margin:0 0 56px;padding-bottom:.08em
 <body>
 <noscript><p style="padding:20px;font:700 20px system-ui">Los juegos necesitan JavaScript. Actívalo en tu navegador y recarga la página.</p></noscript>
 <main class="wrap">
+  <div class="first">
   <h1 class="display">pg games</h1>
   <a class="game" href="bomba/">
     <svg viewBox="0 0 200 220" aria-hidden="true">
@@ -72,6 +80,18 @@ h1.display{font-size:clamp(56px,19vw,112px);margin:0 0 56px;padding-bottom:.08em
     </svg>
     <span><b>Pistas</b><small>2 o más jugadores</small></span>
   </a>
+  </div>
+  <section class="more">
+    <h2>Qué es esto</h2>
+    <p>pg games es una colección de juegos cortos para jugar con amigos desde el navegador, cada uno desde su móvil o su ordenador. No hay que descargar nada ni crear una cuenta: alguien crea una sala, comparte el enlace por WhatsApp o donde quiera, y los demás entran solo con su nombre. Las partidas duran unos minutos, no hay límite de jugadores y casi todos los juegos tienen también un modo individual con récords.</p>
+    <h2>Los juegos</h2>
+    <dl>
+      <dt>Bomba</dt><dd>Te toca una sílaba de dos o tres letras y tienes que escribir una palabra que la contenga antes de que explote la bomba. Si acierta, pasa al siguiente; si explota en tu mano, pierdes una vida. Se puede jugar en castellano, con un diccionario de unas 636.000 formas, o en inglés. <a href="bomba/reglas/">Cómo se juega</a></dd>
+      <dt>Tutti frutti</dt><dd>También conocido como Basta o Stop. Sale una letra al azar y hay que rellenar categorías como nombre, animal o comida con palabras que empiecen por ella. Las respuestas que nadie más ha puesto puntúan más, y las categorías se pueden personalizar. <a href="tutti/reglas/">Cómo se juega</a></dd>
+      <dt>Teclazo</dt><dd>Una carrera de mecanografía: tu coche avanza a medida que escribes el texto, así que gana quien teclea más rápido y con menos errores. En solitario corres contra la sombra de tu mejor marca. <a href="teclazo/reglas/">Cómo se juega</a></dd>
+      <dt>Pistas</dt><dd>Por parejas o equipos. Uno ve una palabra secreta para cada letra de una lista y da pistas de una o dos palabras por chat; su compañero tiene que adivinarlas contra el reloj. Cuantas menos pistas hagan falta, más puntos. <a href="pistas/reglas/">Cómo se juega</a></dd>
+    </dl>
+  </section>
   <footer class="foot"><a href="sobre/">info</a><a href="privacidad/">privacidad</a></footer>
 </main>
 </body>

@@ -99,3 +99,5 @@ button.big{width:100%;font-size:22px;padding:16px 20px}
 .ranklist li.nil:not(:has(span:not(:empty))){min-height:49px}
 @keyframes rkin{from{opacity:0}}
 @keyframes rkup{from{transform:rotate(-.8deg) translateY(16px) scale(.96);opacity:0}}
+.rulelink{display:block;width:fit-content;margin:18px auto 0;font-size:13px;font-weight:600;opacity:.45;text-decoration:none}
+.rulelink:hover{text-decoration:underline}
